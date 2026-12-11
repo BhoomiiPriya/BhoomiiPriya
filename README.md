@@ -2,7 +2,7 @@
 <h1 align="center">Hi there, I'm Bhoomi Priya 👋</h1>
 
 <h3 align="center">
-AI Engineer | M.Tech (AI & Data Science) | IIIT Kota
+AI Engineer | M.Tech (AI & Data Science) | IIIT Kota'26
 </h3>
 
 <p align="center">
@@ -22,15 +22,15 @@ AI Engineer | M.Tech (AI & Data Science) | IIIT Kota
 
 ## 👩‍💻 About Me
 
-I am an **AI Engineer and M.Tech postgraduate in Computer Science**, specializing in **Artificial Intelligence and Data Science** from **IIIT Kota**.
+I am an **AI Engineer and M.Tech postgraduate in Computer Science**, specializing in **Artificial Intelligence and Data Science** from **IIIT Kota'26**.
 
-My interests lie at the intersection of AI research and engineering, with a focus on designing and developing intelligent, scalable, and autonomous AI systems.
+My interests lie at the intersection of AI research and engineering, with a focus on designing and developing intelligent, scalable backend architectures, autonomous AI systems, and agentic workflows powered by Large Language Models (LLMs).
 
 - 🤖 Building AI agents and multi-agent systems.
 - 🧠 Exploring Large Language Models and Generative AI.
 - 🔍 Developing secure and efficient RAG architectures.
 - 🔗 Working with Model Context Protocol (MCP) and tool-integrated AI systems.
-- ⚡ Interested in LLM optimization, evaluation, and production AI systems.
+- ⚡ Working on LLM optimization, evaluation, and production AI systems.
 - 🌱 Continuously learning, experimenting, and building.
 - 🤝 Open to research, collaborations, and exciting opportunities in AI.
 
@@ -138,22 +138,59 @@ My interests lie at the intersection of AI research and engineering, with a focu
 
 ---
 
+
 ## 🔬 Research
 
 ### Secure and Efficient Retrieval-Augmented Generation with LLMs
 
 **A Comparative Study of Vector Databases, Embedding Models, and MCP Integration**
 
-My M.Tech research focuses on:
+`M.Tech Thesis` • `IIIT Kota, 2026` • `AI & Data Science`
 
-- Benchmarking vector databases and embedding models.
-- Evaluating retrieval accuracy, latency, and computational efficiency.
-- Exploring secure and privacy-aware RAG architectures.
-- Integrating MCP for controlled retrieval and tool access.
-- Evaluating LLM faithfulness and hallucinations.
-- Exploring efficient inference and model optimization.
+Designed and empirically evaluated a modular, security-aware Retrieval-Augmented Generation (RAG) framework, investigating the architectural interplay between semantic embedding representations, vector retrieval infrastructures, and Model Context Protocol (MCP)-enabled security mechanisms.
+
+The research focuses on optimizing retrieval performance, contextual grounding, computational efficiency, and data security within LLM-powered architectures.
+
+#### Key Research Contributions
+
+- **Semantic Representation & Embedding Benchmarking:** Comparative evaluation of MiniLM, Sentence-BERT, Mistral Embeddings, and OpenAI text-embedding-3-large using the MS MARCO v2.1 benchmark dataset.
+
+- **Vector Retrieval Infrastructure:** Systematic benchmarking of FAISS, Pinecone, and ChromaDB across indexing efficiency, semantic retrieval accuracy, query latency, throughput, and scalability.
+
+- **Secure RAG Architecture:** Integration of Model Context Protocol (MCP) as controlled retrieval middleware, incorporating sandboxed retrieval, metadata-driven authorization, document-level access control, and audit logging.
+
+- **Information Retrieval Evaluation:** Multi-dimensional performance assessment using Recall@K, Precision@K, Mean Reciprocal Rank (MRR), and Normalized Discounted Cumulative Gain (NDCG).
+
+- **LLM Evaluation & Contextual Grounding:** Quantitative assessment of response faithfulness, contextual relevance, hallucination mitigation, and downstream generation quality.
+
+- **AI Security & Privacy:** Investigation of prompt-injection resistance, unauthorized retrieval, information leakage, and retrieval-layer isolation.
+
+- **System-Level Performance Optimization:** Empirical characterization of accuracy–latency–security trade-offs, embedding dimensionality, computational overhead, and resource utilization across local and cloud-native retrieval infrastructures.
+
+#### Experimental Findings
+
+| Performance Metric | Experimental Result |
+|:-------------------|:-------------------:|
+| LLM Faithfulness | **91%** |
+| Hallucination Rate | **6%** |
+| Highest Embedding Recall@5 | **82%** |
+| Highest Embedding Recall@10 | **89%** |
+| Response Relevance | **9.5/10** |
+| Lowest Vector Retrieval Latency (FAISS) | **12 ms** |
+| MCP Integration Latency Overhead | **8–15%** |
+
+#### Research Domains
+
+`Large Language Models` `Retrieval-Augmented Generation` `Semantic Search` `Vector Databases` `Embedding Models` `Model Context Protocol` `LLM Security` `Information Retrieval` `LLM Evaluation` `AI System Optimization`
+
+<p align="left">
+  <a href="./research/MTech_Research.pdf">
+    <img src="https://img.shields.io/badge/Read_Full_Research-PDF-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Read Full Research PDF" />
+  </a>
+</p>
 
 ---
+
 
 ## 🚀 Featured Projects
 
